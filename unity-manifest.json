@@ -1,0 +1,65 @@
+{
+  "version": 2,
+  "game": "ice-age-baby",
+  "generatedAt": "2026-07-13T15:55:31.754Z",
+  "chunkSize": 19922944,
+  "assets": {
+    "Build/Kill the Ice Age Baby Adventure The Game.data.unityweb": {
+      "kind": "data",
+      "mime": "application/octet-stream",
+      "size": 64125002,
+      "sha256": "26d620c504310313eb0d706020f71a7a2aec3c01480d5a830e21b1952a0aed08",
+      "sourceCompression": "gzip",
+      "chunks": [
+        {
+          "path": "_unity_chunks/data-26d620c504310313/part-000.bin",
+          "size": 19922944,
+          "sha256": "bf6e1a3d2469cd5b87a6b5861bf0d55542b92217d273050bc49476a94b0f553a"
+        },
+        {
+          "path": "_unity_chunks/data-26d620c504310313/part-001.bin",
+          "size": 19922944,
+          "sha256": "bc66267827e453faa1c75d2566b0f39484ba0420c5794ab74a69773fde0c965a"
+        },
+        {
+          "path": "_unity_chunks/data-26d620c504310313/part-002.bin",
+          "size": 19922944,
+          "sha256": "03c7ec31db90e9173411703022025ea4c5939fe170e1f48594039ecf0d949eff"
+        },
+        {
+          "path": "_unity_chunks/data-26d620c504310313/part-003.bin",
+          "size": 4356170,
+          "sha256": "47022de4132432fc8f4437b0fa823e90f18d782ce81657d9ad56a5f530801b1e"
+        }
+      ]
+    },
+    "Build/Kill the Ice Age Baby Adventure The Game.wasm.code.unityweb": {
+      "kind": "wasm",
+      "mime": "application/wasm",
+      "size": 16836621,
+      "sha256": "15944dbf0fe58e1d317a6fb7d5343a3dda38d244e4d66a7a51d7e513062a8e1e",
+      "sourceCompression": "gzip",
+      "chunks": [
+        {
+          "path": "_unity_chunks/wasm-15944dbf0fe58e1d/part-000.bin",
+          "size": 16836621,
+          "sha256": "15944dbf0fe58e1d317a6fb7d5343a3dda38d244e4d66a7a51d7e513062a8e1e"
+        }
+      ]
+    },
+    "Build/Kill the Ice Age Baby Adventure The Game.wasm.framework.unityweb": {
+      "kind": "framework",
+      "mime": "application/javascript; charset=utf-8",
+      "size": 479715,
+      "sha256": "a97d43f79b4de90988822cc2640002a95f07b050c5e5f0165268633d82e6cd3c",
+      "sourceCompression": "gzip",
+      "chunks": [
+        {
+          "path": "_unity_chunks/framework-a97d43f79b4de909/part-000.bin",
+          "size": 479715,
+          "sha256": "a97d43f79b4de90988822cc2640002a95f07b050c5e5f0165268633d82e6cd3c"
+        }
+      ]
+    }
+  }
+}
